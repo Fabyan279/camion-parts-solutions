@@ -1,0 +1,10 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# Redirige /api/contacto → función serverless sin cambiar la URL en el HTML
+[[redirects]]
+  from   = "/api/contacto"
+  to     = "/.netlify/functions/contacto"
+  status = 200
+  force  = true

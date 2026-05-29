@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camión Parts Solutions — Repuestos Isuzu, Freightliner y UD Trucks | Alajuela, CR</title>
+  <meta name="description" content="Venta de repuestos de camión originales y compatibles para Isuzu, Freightliner y UD Trucks en Alajuela, Costa Rica. Envíos a todo el país. Respuesta en menos de 24h.">
+  <meta property="og:title" content="Camión Parts Solutions — Repuestos de Camión en Costa Rica">
+  <meta property="og:description" content="Especialistas en repuestos para Isuzu, Freightliner y UD Trucks. Alajuela, Costa Rica.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:     #000000;
+      --dark:      #1D1D1F;
+      --dark-2:    #2C2C2E;
+      --white:     #FFFFFF;
+      --gray-1:    #F5F5F7;
+      --gray-2:    #86868B;
+      --gray-3:    #424245;
+      --green:     #30D158;
+      --green-dk:  #25A244;
+      --orange:    #FF9F0A;
+      --orange-dk: #E8880A;
+      --radius:    18px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--dark);
+      font-size: 17px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; line-height: 1.1; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .container-wide { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+    /* FADE-IN */
+    .fade-in { opacity: 0; transform: translateY(32px); transition: opacity 0.7s cubic-bezier(.25,.46,.45,.94), transform 0.7s cubic-bezier(.25,.46,.45,.94); }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      background: rgba(0,0,0,0.82);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      transition: background 0.3s;
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 52px; }
+    .nav-logo img { height: 42px; width: auto; display: block; object-fit: contain; filter: drop-shadow(0 1px 4px rgba(0,0,0,0.5)); }
+
+    .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.75); font-size: 13px; font-weight: 400; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--white); }
+    .nav-cta { background: var(--green) !important; color: var(--black) !important; padding: 7px 16px; border-radius: 20px; font-weight: 600 !important; transition: background 0.2s !important; }
+    .nav-cta:hover { background: var(--green-dk) !important; }
+
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .hamburger span { display: block; width: 22px; height: 1.5px; background: var(--white); border-radius: 2px; transition: all 0.3s; }
+    .hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    .mobile-menu { display: none; background: #111; border-top: 1px solid rgba(255,255,255,0.08); padding: 12px 24px 20px; }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a { display: block; color: rgba(255,255,255,0.8); font-size: 16px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
+    .mobile-menu a:last-child { border-bottom: none; }
+
+    /* ── HERO ── */
+    #inicio {
+      background: var(--black);
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center;
+      padding: 120px 24px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    #inicio::before {
+      content: '';
+      position: absolute; top: 20%; left: 50%; transform: translateX(-50%);
+      width: 800px; height: 800px;
+      background: radial-gradient(circle, rgba(48,209,88,0.08) 0%, transparent 65%);
+      border-radius: 50%; pointer-events: none;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 13px; font-weight: 600; letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 24px;
+    }
+
+    .hero-title {
+      font-size: clamp(52px, 9vw, 96px);
+      font-weight: 900;
+      color: var(--white);
+      letter-spacing: -2px;
+      margin-bottom: 24px;
+      line-height: 1.0;
+    }
+    .hero-title .line2 { color: var(--green); display: block; }
+
+    .hero-sub {
+      font-size: clamp(17px, 2.5vw, 22px);
+      color: var(--gray-2);
+      max-width: 580px;
+      margin: 0 auto 40px;
+      font-weight: 400;
+      line-height: 1.55;
+    }
+
+    .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+    .btn-hero-primary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--green); color: var(--black);
+      font-weight: 700; font-size: 16px;
+      padding: 14px 28px; border-radius: 50px;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-hero-primary:hover { background: var(--green-dk); transform: translateY(-2px); }
+
+    .btn-hero-outline {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: transparent; color: var(--white);
+      font-weight: 600; font-size: 16px;
+      padding: 14px 28px; border-radius: 50px;
+      border: 1.5px solid rgba(255,255,255,0.3);
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .btn-hero-outline:hover { border-color: var(--white); transform: translateY(-2px); }
+
+    .hero-strip {
+      display: flex; gap: 48px; justify-content: center; flex-wrap: wrap;
+      margin-top: 72px; padding-top: 40px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .hero-strip-item { text-align: center; }
+    .hero-strip-num   { font-family: 'Montserrat', sans-serif; font-size: 32px; font-weight: 900; color: var(--white); }
+    .hero-strip-label { font-size: 13px; color: var(--gray-2); letter-spacing: 0.5px; margin-top: 4px; }
+
+    /* ── SECTION COMMONS ── */
+    .sec-dark  { background: var(--black); padding: 100px 0; }
+    .sec-light { background: var(--gray-1); padding: 100px 0; }
+    .sec-white { background: var(--white); padding: 100px 0; }
+
+    .sec-eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--green); margin-bottom: 16px; }
+    .sec-eyebrow.light { color: var(--green); }
+
+    .sec-title-dark  { font-size: clamp(36px, 5vw, 56px); font-weight: 900; color: var(--white); letter-spacing: -1px; margin-bottom: 16px; }
+    .sec-title-light { font-size: clamp(36px, 5vw, 56px); font-weight: 900; color: var(--dark); letter-spacing: -1px; margin-bottom: 16px; }
+
+    .sec-sub-dark  { font-size: 19px; color: var(--gray-2); max-width: 520px; }
+    .sec-sub-light { font-size: 19px; color: var(--gray-2); max-width: 520px; }
+
+    .sec-header { margin-bottom: 56px; }
+    .sec-header.center { text-align: center; }
+    .sec-header.center .sec-sub-dark,
+    .sec-header.center .sec-sub-light { margin: 0 auto; }
+
+    /* ── MARCAS ── */
+    .marcas-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+
+    .marca-card {
+      background: var(--white);
+      padding: 48px 36px;
+      text-align: center;
+      transition: background 0.25s;
+      cursor: default;
+    }
+    .marca-card:hover { background: #FAFAFA; }
+
+    .marca-emblem {
+      height: 80px;
+      margin: 0 auto 24px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .marca-emblem img {
+      max-height: 80px;
+      max-width: 180px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+      transition: transform 0.3s;
+    }
+    .marca-card:hover .marca-emblem img { transform: scale(1.06); }
+
+    .marca-card h3 { font-size: 22px; font-weight: 800; color: var(--dark); margin-bottom: 10px; }
+    .marca-card p  { font-size: 15px; color: var(--gray-2); line-height: 1.6; }
+    .marca-tag     { display: inline-block; margin-top: 16px; font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 20px; }
+    .marca-tag.isuzu        { background: #FFF0F0; color: #CC0000; }
+    .marca-tag.freightliner { background: #EFF4FF; color: #003087; }
+    .marca-tag.ud           { background: #FFF5EC; color: #E8600A; }
+
+    /* ── CATÁLOGO ── */
+    .repuestos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+
+    .repuesto-card {
+      background: var(--dark-2);
+      padding: 40px 32px;
+      transition: background 0.25s;
+    }
+    .repuesto-card:hover { background: #3A3A3C; }
+
+    .repuesto-icon { font-size: 40px; margin-bottom: 20px; }
+    .repuesto-card h3 { font-size: 20px; font-weight: 700; color: var(--white); margin-bottom: 10px; }
+    .repuesto-card p  { font-size: 14px; color: var(--gray-2); line-height: 1.6; }
+    .repuesto-cta     { margin-top: 20px; font-size: 14px; font-weight: 600; color: var(--green); display: flex; align-items: center; gap: 4px; transition: gap 0.2s; }
+    .repuesto-card:hover .repuesto-cta { gap: 8px; }
+
+    /* ── GALERÍA ── */
+    .galeria-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
+    .galeria-item { position: relative; aspect-ratio: 4/3; overflow: hidden; cursor: pointer; }
+    .galeria-item:first-child { grid-column: span 2; aspect-ratio: 16/9; }
+    .galeria-item:hover .galeria-placeholder { filter: brightness(1.12); }
+
+    .galeria-placeholder { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; transition: filter 0.3s; }
+    .galeria-placeholder.g1 { background: linear-gradient(160deg, #1a1a2e, #16213e); }
+    .galeria-placeholder.g2 { background: linear-gradient(160deg, #0f3460, #533483); }
+    .galeria-placeholder.g3 { background: linear-gradient(160deg, #1b1b2f, #2b2d42); }
+    .galeria-placeholder.g4 { background: linear-gradient(160deg, #162447, #1f4068); }
+    .galeria-placeholder.g5 { background: linear-gradient(160deg, #0d0d0d, #1a1a1a); }
+    .galeria-placeholder.g6 { background: linear-gradient(160deg, #1a0a00, #2d1000); }
+
+    .galeria-placeholder .g-icon  { font-size: 40px; }
+    .galeria-placeholder .g-label { font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.7); letter-spacing: 0.5px; }
+
+    .galeria-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0); display: flex; align-items: flex-end; padding: 20px; transition: background 0.3s; }
+    .galeria-item:hover .galeria-overlay { background: rgba(0,0,0,0.35); }
+    .galeria-overlay span { color: var(--white); font-size: 13px; font-weight: 600; opacity: 0; transition: opacity 0.3s; background: rgba(255,255,255,0.15); padding: 6px 14px; border-radius: 20px; backdrop-filter: blur(4px); }
+    .galeria-item:hover .galeria-overlay span { opacity: 1; }
+
+    .galeria-note { text-align: center; margin-top: 24px; font-size: 14px; color: var(--gray-2); }
+
+    /* ── PRECIOS ── */
+    .precios-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+
+    .precio-card { background: var(--dark-2); overflow: hidden; transition: background 0.25s; position: relative; }
+    .precio-card:hover { background: #3A3A3C; }
+    .precio-card.featured { background: #1C1C1E; }
+    .precio-card.featured::before { content: 'MÁS CONSULTADO'; position: absolute; top: 16px; right: 16px; font-size: 10px; font-weight: 700; letter-spacing: 1px; color: var(--orange); border: 1px solid var(--orange); padding: 3px 10px; border-radius: 20px; }
+
+    .precio-top { padding: 32px 28px 0; }
+    .precio-icon { font-size: 32px; margin-bottom: 16px; }
+    .precio-cat  { font-size: 13px; font-weight: 600; color: var(--gray-2); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+    .precio-val  { font-family: 'Montserrat', sans-serif; font-size: 44px; font-weight: 900; color: var(--white); line-height: 1; }
+    .precio-card.featured .precio-val { color: var(--orange); }
+    .precio-val sup { font-size: 20px; vertical-align: super; }
+
+    .precio-divider { height: 1px; background: rgba(255,255,255,0.08); margin: 24px 28px; }
+
+    .precio-list { list-style: none; padding: 0 28px 28px; display: flex; flex-direction: column; gap: 10px; }
+    .precio-list li { font-size: 14px; color: var(--gray-2); display: flex; gap: 8px; align-items: flex-start; }
+    .precio-list li::before { content: '—'; color: var(--green); flex-shrink: 0; }
+    .precio-list li.featured-li::before { color: var(--orange); }
+
+    .btn-cotizar {
+      display: block; margin: 0 28px 28px;
+      text-align: center; padding: 12px;
+      border-radius: 10px; font-size: 14px; font-weight: 600;
+      border: 1.5px solid rgba(255,255,255,0.2);
+      color: var(--white);
+      transition: all 0.2s;
+    }
+    .btn-cotizar:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.4); }
+    .precio-card.featured .btn-cotizar { border-color: var(--orange); color: var(--orange); }
+    .precio-card.featured .btn-cotizar:hover { background: rgba(255,159,10,0.1); }
+
+    /* ── CÓMO FUNCIONA (reemplaza testimonios) ── */
+    #como-funciona { padding: 100px 0; background: var(--gray-1); }
+
+    .pasos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 60px; }
+
+    .paso-card { background: var(--white); padding: 48px 36px; position: relative; overflow: hidden; }
+    .paso-num {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 80px; font-weight: 900;
+      color: rgba(0,0,0,0.05);
+      line-height: 1;
+      position: absolute; top: 16px; right: 24px;
+      user-select: none;
+    }
+    .paso-icon { font-size: 40px; margin-bottom: 20px; position: relative; z-index: 1; }
+    .paso-step { font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--green); margin-bottom: 10px; position: relative; z-index: 1; }
+    .paso-card h3 { font-size: 22px; font-weight: 800; color: var(--dark); margin-bottom: 12px; line-height: 1.2; position: relative; z-index: 1; }
+    .paso-card p  { font-size: 15px; color: var(--gray-2); line-height: 1.6; position: relative; z-index: 1; }
+
+    /* ── NOSOTROS / STATS ── */
+    #nosotros { padding: 100px 0; background: var(--black); }
+
+    .nosotros-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .nosotros-text .sec-sub-dark { margin-bottom: 40px; }
+
+    .difs { display: flex; flex-direction: column; gap: 28px; }
+    .dif  { display: flex; gap: 20px; align-items: flex-start; }
+    .dif-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); flex-shrink: 0; margin-top: 8px; }
+    .dif h4 { font-size: 17px; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+    .dif p  { font-size: 14px; color: var(--gray-2); line-height: 1.6; }
+
+    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+    .stat-box { background: var(--dark-2); padding: 40px 32px; text-align: center; }
+    .stat-box.wide { grid-column: span 2; }
+    .stat-box .s-num   { font-family: 'Montserrat', sans-serif; font-size: 52px; font-weight: 900; color: var(--white); line-height: 1; }
+    .stat-box .s-label { font-size: 13px; color: var(--gray-2); text-transform: uppercase; letter-spacing: 1px; margin-top: 8px; }
+    .stat-box .s-icon  { font-size: 28px; margin-bottom: 12px; }
+
+    /* ── CONTACTO ── */
+    #contacto { padding: 100px 0; background: var(--gray-1); }
+
+    .contacto-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+
+    .contacto-desc { font-size: 17px; color: var(--gray-2); margin-bottom: 36px; line-height: 1.65; }
+
+    .info-list { display: flex; flex-direction: column; gap: 20px; }
+    .info-row  { display: flex; align-items: flex-start; gap: 16px; }
+    .info-dot  { width: 40px; height: 40px; background: var(--white); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+    .info-lbl  { font-size: 12px; color: var(--gray-2); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
+    .info-val  { font-size: 15px; font-weight: 600; color: var(--dark); }
+
+    .contacto-form-box { background: var(--white); border-radius: 20px; padding: 40px 36px; box-shadow: 0 4px 40px rgba(0,0,0,0.06); }
+
+    .form-group { margin-bottom: 18px; }
+    .form-group label { display: block; font-size: 13px; font-weight: 600; color: var(--dark); margin-bottom: 6px; }
+    .form-group label em { color: #E74C3C; font-style: normal; margin-left: 2px; }
+
+    .form-ctrl {
+      width: 100%; padding: 12px 16px;
+      border: 1.5px solid #E0E0E0;
+      border-radius: 10px;
+      font-family: 'Inter', sans-serif; font-size: 15px;
+      color: var(--dark); background: var(--white);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .form-ctrl:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgba(48,209,88,0.12); }
+    .form-ctrl.err   { border-color: #E74C3C; }
+    textarea.form-ctrl { resize: vertical; min-height: 100px; }
+
+    .form-err { font-size: 12px; color: #E74C3C; margin-top: 4px; display: none; }
+    .form-err.show { display: block; }
+
+    .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+    .consent-wrap { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; }
+    .consent-wrap input { margin-top: 3px; width: 16px; height: 16px; accent-color: var(--green); flex-shrink: 0; }
+    .consent-text { font-size: 13px; color: var(--gray-2); }
+    .consent-text a { color: var(--dark); font-weight: 600; }
+
+    .btn-enviar {
+      width: 100%; padding: 15px;
+      background: var(--dark); color: var(--white);
+      border: none; border-radius: 12px;
+      font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 700;
+      cursor: pointer; margin-top: 10px;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-enviar:hover { background: #333; transform: translateY(-1px); }
+    .btn-enviar:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+
+    .form-msg { display: none; padding: 14px 18px; border-radius: 12px; font-size: 14px; font-weight: 500; margin-top: 14px; }
+    .form-msg.ok  { display: block; background: #F0FFF4; color: #166534; border: 1px solid #86EFAC; }
+    .form-msg.bad { display: block; background: #FFF5F5; color: #9B1C1C; border: 1px solid #FCA5A5; }
+
+    .wa-fallback { display: none; margin-top: 12px; text-align: center; }
+    .wa-fallback a {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #25D366; color: var(--white);
+      font-weight: 700; font-size: 14px;
+      padding: 12px 24px; border-radius: 50px;
+      transition: background 0.2s;
+    }
+    .wa-fallback a:hover { background: #1FAD53; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--black); padding: 48px 0 28px; border-top: 1px solid rgba(255,255,255,0.06); }
+
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; padding-bottom: 32px; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .f-brand-name { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 16px; color: var(--white); margin-bottom: 12px; }
+    .f-brand-name span { color: var(--green); }
+    .f-brand-desc { font-size: 14px; color: var(--gray-2); line-height: 1.7; max-width: 260px; margin-bottom: 20px; }
+    .social-row { display: flex; gap: 10px; }
+    .social-btn { width: 34px; height: 34px; background: rgba(255,255,255,0.06); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 15px; transition: background 0.2s; }
+    .social-btn:hover { background: rgba(255,255,255,0.14); }
+    .f-col h4 { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--gray-2); margin-bottom: 16px; }
+    .f-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .f-col ul li a { font-size: 14px; color: rgba(255,255,255,0.55); transition: color 0.2s; }
+    .f-col ul li a:hover { color: var(--white); }
+    .footer-btm { display: flex; justify-content: space-between; align-items: center; padding-top: 24px; font-size: 12px; color: rgba(255,255,255,0.3); }
+
+    /* ── FLOATING WHATSAPP ── */
+    .wa-float { position: fixed; bottom: 28px; right: 28px; z-index: 999; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+    .wa-tip { background: var(--white); color: var(--dark); font-size: 13px; font-weight: 500; padding: 7px 14px; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.15); white-space: nowrap; opacity: 0; transform: translateX(8px); transition: all 0.25s; pointer-events: none; }
+    .wa-float:hover .wa-tip { opacity: 1; transform: translateX(0); }
+    .wa-btn { width: 56px; height: 56px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.25s; animation: waPulse 2.5s infinite; }
+    .wa-btn:hover { transform: scale(1.1); animation: none; }
+    @keyframes waPulse {
+      0%,100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+      50%      { box-shadow: 0 4px 28px rgba(37,211,102,0.6), 0 0 0 8px rgba(37,211,102,0.08); }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .marcas-grid    { grid-template-columns: 1fr; gap: 2px; }
+      .repuestos-grid { grid-template-columns: 1fr 1fr; }
+      .precios-grid   { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+      .pasos-grid     { grid-template-columns: 1fr; }
+      .nosotros-grid  { grid-template-columns: 1fr; }
+      .stats-grid     { order: -1; }
+      .contacto-grid  { grid-template-columns: 1fr; }
+      .footer-grid    { grid-template-columns: 1fr 1fr; }
+      .footer-grid .footer-brand { grid-column: span 2; }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .repuestos-grid { grid-template-columns: 1fr; }
+      .galeria-grid   { grid-template-columns: 1fr 1fr; }
+      .galeria-item:first-child { grid-column: span 2; aspect-ratio: 4/3; }
+      .form-row-2 { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-grid .footer-brand { grid-column: span 1; }
+      .footer-btm { flex-direction: column; gap: 8px; text-align: center; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .stat-box.wide { grid-column: span 2; }
+      .hero-strip { gap: 32px; }
+      .contacto-form-box { padding: 28px 20px; }
+    }
+
+    /* ── LOADER ── */
+    #loader { position:fixed;inset:0;z-index:9999;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;transition:opacity .6s,visibility .6s; }
+    #loader.out { opacity:0;visibility:hidden; }
+    #loader img { height:110px;width:auto;border-radius:12px;animation:ldP 1.2s ease-in-out infinite; }
+    .ld-bar { width:180px;height:3px;background:rgba(255,255,255,.1);border-radius:2px;overflow:hidden; }
+    .ld-fill { height:100%;width:0;background:var(--green);border-radius:2px;animation:ldF 1.4s ease-out forwards;box-shadow:0 0 8px rgba(48,209,88,.6); }
+    @keyframes ldP { 0%,100%{transform:scale(1)}50%{transform:scale(1.05)} }
+    @keyframes ldF { to{width:100%} }
+
+    /* ── PROGRESS BAR ── */
+    #prog { position:fixed;top:0;left:0;height:3px;width:0;background:var(--green);z-index:300;box-shadow:0 0 10px rgba(48,209,88,.7);pointer-events:none;transition:width .1s linear; }
+
+
+    /* ── FLOATING PARTICLES ── */
+    .particles { position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0; }
+    .par { position:absolute;font-size:22px;opacity:.1;animation:floatP var(--d,9s) ease-in-out infinite var(--dl,0s); }
+    @keyframes floatP { 0%,100%{transform:translateY(0) rotate(0deg);opacity:.08}50%{transform:translateY(-50px) rotate(200deg);opacity:.18} }
+
+    /* ── BACK TO TOP ── */
+    #btt { position:fixed;bottom:96px;right:28px;z-index:148;width:44px;height:44px;background:var(--dark-2);border:1px solid rgba(255,255,255,.12);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;cursor:pointer;opacity:0;transform:translateY(10px);transition:opacity .3s,transform .3s,background .2s;pointer-events:none; }
+    #btt.show { opacity:1;transform:none;pointer-events:all; }
+    #btt:hover { background:var(--green);border-color:var(--green);color:#000; }
+
+    /* ── STICKY CTA ── */
+    #scta { position:fixed;bottom:0;left:0;right:0;z-index:149;background:rgba(0,0,0,.93);backdrop-filter:blur(14px);border-top:1px solid rgba(48,209,88,.18);padding:10px 20px;display:flex;align-items:center;justify-content:center;gap:14px;transform:translateY(100%);transition:transform .4s cubic-bezier(.25,.46,.45,.94); }
+    #scta.show { transform:none; }
+    #scta p { color:rgba(255,255,255,.7);font-size:13px;margin:0; }
+    #scta a { background:var(--green);color:#000;font-weight:700;font-size:13px;padding:9px 20px;border-radius:50px;white-space:nowrap;transition:background .2s; }
+    #scta a:hover { background:var(--green-dk); }
+    #scta-x { background:none;border:none;color:rgba(255,255,255,.3);font-size:18px;cursor:pointer;padding:0;line-height:1; }
+
+    /* ── LIGHTBOX ── */
+    #lb { position:fixed;inset:0;z-index:600;background:rgba(0,0,0,0);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s,background .3s; }
+    #lb.open { opacity:1;pointer-events:all;background:rgba(0,0,0,.92); }
+    .lb-box { position:relative;width:min(840px,90vw); }
+    .lb-card { aspect-ratio:16/9;border-radius:14px;overflow:hidden;transform:scale(.88);transition:transform .35s cubic-bezier(.25,.46,.45,.94); }
+    #lb.open .lb-card { transform:scale(1); }
+    .lb-x { position:absolute;top:-46px;right:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;width:34px;height:34px;border-radius:50%;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s; }
+    .lb-x:hover { background:rgba(255,255,255,.18); }
+    .lb-arr { position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.15);color:#fff;width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s; }
+    .lb-arr:hover { background:rgba(48,209,88,.35); }
+    #lb-prev{left:-54px}#lb-next{right:-54px}
+    .lb-dots { display:flex;justify-content:center;gap:6px;margin-top:14px; }
+    .lb-d { width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.25);cursor:pointer;transition:background .2s,transform .2s; }
+    .lb-d.on { background:var(--green);transform:scale(1.35); }
+    @media(max-width:640px){#lb-prev{left:-14px}#lb-next{right:-14px}}
+
+    /* ── RIPPLE ── */
+    .rpl{position:relative;overflow:hidden}
+    .rpl-w{position:absolute;border-radius:50%;background:rgba(255,255,255,.28);transform:scale(0);animation:rplA .55s linear;pointer-events:none}
+    @keyframes rplA{to{transform:scale(4);opacity:0}}
+
+    /* ── 3D TILT ── */
+    .tilt { transform-style:preserve-3d;transition:transform .12s ease-out,box-shadow .2s; }
+
+    /* ── SLIDE ANIMATIONS ── */
+    .sl-l{opacity:0;transform:translateX(-44px);transition:opacity .7s cubic-bezier(.25,.46,.45,.94),transform .7s cubic-bezier(.25,.46,.45,.94)}
+    .sl-r{opacity:0;transform:translateX(44px);transition:opacity .7s cubic-bezier(.25,.46,.45,.94),transform .7s cubic-bezier(.25,.46,.45,.94)}
+    .sc-i{opacity:0;transform:scale(.87);transition:opacity .65s ease,transform .65s ease}
+    .sl-l.vis,.sl-r.vis,.sc-i.vis{opacity:1;transform:none}
+
+    /* ── ACTIVE NAV ── */
+    .nav-links a.act { color:var(--green) !important; }
+
+    /* ── BRAND GLOW ── */
+    .marca-card.isuzu:hover        { box-shadow:0 16px 48px rgba(204,0,0,.14); }
+    .marca-card.freightliner:hover { box-shadow:0 16px 48px rgba(0,48,135,.10); }
+    .marca-card.ud:hover           { box-shadow:0 16px 48px rgba(80,80,80,.14); }
+
+    /* ── TYPEWRITER CURSOR ── */
+    .twc { display:inline-block;width:3px;height:.85em;background:var(--green);margin-left:3px;vertical-align:middle;animation:twB .7s step-end infinite; }
+    @keyframes twB{0%,100%{opacity:1}50%{opacity:0}}
+
+    /* ── SHAKE ── */
+    @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+    .shake { animation:shake .35s ease; }
+  </style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <img src="/imagenes/logo.jpg" alt="Camión Parts Solutions">
+  <div class="ld-bar"><div class="ld-fill"></div></div>
+</div>
+
+<!-- SCROLL PROGRESS -->
+<div id="prog"></div>
+
+<!-- BACK TO TOP -->
+<button id="btt" aria-label="Volver arriba">↑</button>
+
+<!-- STICKY CTA -->
+<div id="scta">
+  <p>¿Necesita un repuesto para su camión?</p>
+  <a href="https://wa.me/50671044779?text=Hola%2C%20quiero%20consultar%20un%20repuesto" class="rpl">💬 Consultar ahora</a>
+  <button id="scta-x" aria-label="Cerrar">✕</button>
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lb" role="dialog" aria-modal="true">
+  <div class="lb-box">
+    <button class="lb-x" id="lb-x">✕</button>
+    <div class="lb-card" id="lb-card"></div>
+    <div class="lb-dots" id="lb-dots"></div>
+    <button class="lb-arr" id="lb-prev">‹</button>
+    <button class="lb-arr" id="lb-next">›</button>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">
+        <img src="/imagenes/logo.jpg" alt="Camión Parts Solutions">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#marcas">Marcas</a></li>
+        <li><a href="#repuestos">Catálogo</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#precios">Precios</a></li>
+        <li><a href="#contacto" class="nav-cta">Consultar</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#marcas"    onclick="closeMobile()">Marcas</a>
+    <a href="#repuestos" onclick="closeMobile()">Catálogo</a>
+    <a href="#galeria"   onclick="closeMobile()">Galería</a>
+    <a href="#precios"   onclick="closeMobile()">Precios</a>
+    <a href="#contacto"  onclick="closeMobile()">Contacto</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="inicio">
+  <div class="particles" aria-hidden="true">
+    <div class="par" style="left:8%;top:20%;--d:8s;--dl:0s">⚙️</div>
+    <div class="par" style="left:18%;top:65%;--d:11s;--dl:1.5s">🔧</div>
+    <div class="par" style="left:78%;top:18%;--d:9s;--dl:0.7s">🔩</div>
+    <div class="par" style="left:88%;top:60%;--d:13s;--dl:2s">⚡</div>
+    <div class="par" style="left:50%;top:80%;--d:10s;--dl:3s">🛑</div>
+    <div class="par" style="left:35%;top:12%;--d:12s;--dl:1s">🔨</div>
+    <div class="par" style="left:65%;top:75%;--d:7s;--dl:2.5s">🏗️</div>
+    <div class="par" style="left:92%;top:35%;--d:14s;--dl:0.3s">⚙️</div>
+  </div>
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="fade-in">
+      <img src="/imagenes/logo.jpg" alt="Camión Parts Solutions" style="height:120px;width:auto;object-fit:contain;margin:0 auto 28px;border-radius:12px;filter:drop-shadow(0 4px 20px rgba(48,209,88,0.2));">
+      <div class="hero-eyebrow">📍 Alajuela, Costa Rica</div>
+      <h1 class="hero-title">
+        El repuesto correcto.
+        <span class="line2">Hoy.</span>
+      </h1>
+      <p class="hero-sub">
+        Especialistas en UD Trucks, Isuzu y Freightliner. Repuestos originales y compatibles con garantía. Un camión parado es dinero perdido.
+      </p>
+      <div class="hero-btns">
+        <a class="btn-hero-primary rpl" href="https://wa.me/50671044779?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20consultar%20por%20un%20repuesto">
+          💬 Consultar por WhatsApp
+        </a>
+        <a class="btn-hero-outline" href="#repuestos">Ver catálogo</a>
+      </div>
+      <div class="hero-strip">
+        <div class="hero-strip-item">
+          <div class="hero-strip-num">3</div>
+          <div class="hero-strip-label">Marcas especializadas</div>
+        </div>
+        <div class="hero-strip-item">
+          <div class="hero-strip-num">&lt;24h</div>
+          <div class="hero-strip-label">Tiempo de respuesta</div>
+        </div>
+        <div class="hero-strip-item">
+          <div class="hero-strip-num">CR</div>
+          <div class="hero-strip-label">Envíos nacionales</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARCAS -->
+<section id="marcas" class="sec-white" style="padding-top:0;">
+  <div class="container-wide">
+    <div class="sec-header center fade-in" style="padding-top:80px;">
+      <div class="sec-eyebrow" style="color:#30D158;">Marcas que atendemos</div>
+      <h2 class="sec-title-light">Expertos en las marcas más usadas.</h2>
+    </div>
+    <div class="marcas-grid fade-in">
+      <div class="marca-card ud tilt">
+        <div class="marca-emblem">
+          <img src="/imagenes/ud-trucks-logo.webp" alt="UD Trucks">
+        </div>
+        <h3>UD Trucks</h3>
+        <p>Quon, Condor, UD 1800, UD 2000, UD 2300, UD 2600 y toda la línea japonesa de alta resistencia. Amplia experiencia en modelos clásicos y modernos.</p>
+        <div class="marca-tag ud">Motor · Eléctrico · Filtros</div>
+      </div>
+      <div class="marca-card isuzu tilt">
+        <div class="marca-emblem">
+          <img src="/imagenes/isuzu-logo.webp" alt="Isuzu">
+        </div>
+        <h3>Isuzu</h3>
+        <p>NQR, NPR, NMR, FRR, FVR, FVM, FVZ, FSR, ELF, Forward y Giga. Repuestos para toda la línea comercial y de carga pesada.</p>
+        <div class="marca-tag isuzu">Motor · Transmisión · Suspensión</div>
+      </div>
+      <div class="marca-card freightliner tilt">
+        <div class="marca-emblem">
+          <img src="/imagenes/freightliner-logo.webp" alt="Freightliner">
+        </div>
+        <h3>Freightliner</h3>
+        <p>Cascadia, M2 106, M2 112, Columbia, Century Class, Classic XL, FLC, FL70, FL80, FL106 y FL112. Cobertura total para camiones ligeros, medianos y pesados.</p>
+        <div class="marca-tag freightliner">Frenos · Motor · Carrocería</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATÁLOGO -->
+<section id="repuestos" class="sec-dark">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <div class="sec-eyebrow">Catálogo</div>
+      <h2 class="sec-title-dark">Todo lo que tu camión necesita.</h2>
+      <p class="sec-sub-dark">Si no lo tenemos en existencia, lo conseguimos. Escríbenos con la referencia exacta de la pieza.</p>
+    </div>
+  </div>
+  <div class="container-wide">
+    <div class="repuestos-grid fade-in">
+      <div class="repuesto-card">
+        <div class="repuesto-icon">⚙️</div>
+        <h3>Motor y Transmisión</h3>
+        <p>Pistones, anillos, válvulas, juntas, embragues, sincronizadores y cajas completas.</p>
+        <a class="repuesto-cta" href="https://wa.me/50671044779?text=Hola%2C%20quiero%20consultar%20disponibilidad%20de%20repuestos%20de%20Motor%20y%20Transmisi%C3%B3n%20para%20mi%20cami%C3%B3n" target="_blank">Consultar disponibilidad →</a>
+      </div>
+      <div class="repuesto-card">
+        <div class="repuesto-icon">🛑</div>
+        <h3>Sistema de Frenos</h3>
+        <p>Pastillas, discos, tambores, zapatas, cilindros maestros y válvulas de aire.</p>
+        <a class="repuesto-cta" href="https://wa.me/50671044779?text=Hola%2C%20quiero%20consultar%20disponibilidad%20de%20Sistema%20de%20Frenos%20para%20mi%20cami%C3%B3n" target="_blank">Consultar disponibilidad →</a>
+      </div>
+      <div class="repuesto-card">
+        <div class="repuesto-icon">🔧</div>
+        <h3>Filtros y Mantenimiento</h3>
+        <p>Filtros de aceite, aire, combustible e hidráulico. Lubricantes especializados para camión.</p>
+        <a class="repuesto-cta" href="https://wa.me/50671044779?text=Hola%2C%20quiero%20consultar%20disponibilidad%20de%20Filtros%20y%20Mantenimiento%20para%20mi%20cami%C3%B3n" target="_blank">Consultar disponibilidad →</a>
+      </div>
+      <div class="repuesto-card">
+        <div class="repuesto-icon">⚡</div>
+        <h3>Sistema Eléctrico</h3>
+        <p>Alternadores, arrancadores, sensores, módulos ECM, arneses y luces de trabajo.</p>
+        <a class="repuesto-cta" href="https://wa.me/50671044779?text=Hola%2C%20quiero%20consultar%20disponibilidad%20de%20Sistema%20El%C3%A9ctrico%20para%20mi%20cami%C3%B3n" target="_blank">Consultar disponibilidad →</a>
+      </div>
+      <div class="repuesto-card">
+        <div class="repuesto-icon">🔩</div>
+        <h3>Suspensión y Dirección</h3>
+        <p>Muelles, amortiguadores, rótulas, terminales, cajas de dirección y barra estabilizadora.</p>
+        <a class="repuesto-cta" href="https://wa.me/50671044779?text=Hola%2C%20quiero%20consultar%20disponibilidad%20de%20Suspensi%C3%B3n%20y%20Direcci%C3%B3n%20para%20mi%20cami%C3%B3n" target="_blank">Consultar disponibilidad →</a>
+      </div>
+      <div class="repuesto-card">
+        <div class="repuesto-icon">🏗️</div>
+        <h3>Carrocería y Estructura</h3>
+        <p>Espejos, manijas, luces, guardabarros, bisagras, parachoques y piezas de fibra.</p>
+        <a class="repuesto-cta" href="https://wa.me/50671044779?text=Hola%2C%20quiero%20consultar%20disponibilidad%20de%20Carrocer%C3%ADa%20y%20Estructura%20para%20mi%20cami%C3%B3n" target="_blank">Consultar disponibilidad →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria" class="sec-light">
+  <div class="container">
+    <div class="sec-header center fade-in">
+      <div class="sec-eyebrow">Galería</div>
+      <h2 class="sec-title-light">Nuestros productos.</h2>
+      <p class="sec-sub-light">Inventario en bodega y bajo pedido. Contáctenos para ver piezas específicas.</p>
+    </div>
+  </div>
+  <div class="container-wide">
+    <div class="galeria-grid fade-in">
+      <div class="galeria-item">
+        <div class="galeria-placeholder g1"><span class="g-icon">⚙️</span><span class="g-label">Motor y Transmisión</span></div>
+        <div class="galeria-overlay"><span>Ver más</span></div>
+      </div>
+      <div class="galeria-item">
+        <div class="galeria-placeholder g2"><span class="g-icon">🔧</span><span class="g-label">Filtros</span></div>
+        <div class="galeria-overlay"><span>Ver más</span></div>
+      </div>
+      <div class="galeria-item">
+        <div class="galeria-placeholder g3"><span class="g-icon">🛑</span><span class="g-label">Frenos</span></div>
+        <div class="galeria-overlay"><span>Ver más</span></div>
+      </div>
+      <div class="galeria-item">
+        <div class="galeria-placeholder g4"><span class="g-icon">⚡</span><span class="g-label">Eléctrico</span></div>
+        <div class="galeria-overlay"><span>Ver más</span></div>
+      </div>
+      <div class="galeria-item">
+        <div class="galeria-placeholder g5"><span class="g-icon">🔩</span><span class="g-label">Suspensión</span></div>
+        <div class="galeria-overlay"><span>Ver más</span></div>
+      </div>
+      <div class="galeria-item">
+        <div class="galeria-placeholder g6"><span class="g-icon">🏗️</span><span class="g-label">Carrocería</span></div>
+        <div class="galeria-overlay"><span>Ver más</span></div>
+      </div>
+    </div>
+    <p class="galeria-note">📸 Próximamente fotos reales de inventario.</p>
+  </div>
+</section>
+
+<!-- PRECIOS -->
+<section id="precios" class="sec-dark">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <div class="sec-eyebrow">Precios</div>
+      <h2 class="sec-title-dark">Precios competitivos.<br>Sin vueltas.</h2>
+      <p class="sec-sub-dark">Precios de referencia en colones. Cotización exacta por WhatsApp según marca, modelo y año.</p>
+    </div>
+  </div>
+  <div class="container-wide">
+    <div class="precios-grid fade-in">
+      <div class="precio-card">
+        <div class="precio-top">
+          <div class="precio-icon">🔧</div>
+          <div class="precio-cat">Filtros y Mantenimiento</div>
+          <div class="precio-val"><sup>₡</sup>3.500</div>
+        </div>
+        <div class="precio-divider"></div>
+        <ul class="precio-list">
+          <li>Filtro de aceite desde ₡3.500</li>
+          <li>Filtro de aire desde ₡8.000</li>
+          <li>Filtro de combustible desde ₡5.500</li>
+          <li>Kits de mantenimiento disponibles</li>
+        </ul>
+        <a class="btn-cotizar" href="https://wa.me/50671044779?text=Hola%2C%20quiero%20cotizar%20filtros%20para%20mi%20cami%C3%B3n">Cotizar por WhatsApp</a>
+      </div>
+      <div class="precio-card featured">
+        <div class="precio-top">
+          <div class="precio-icon">🛑</div>
+          <div class="precio-cat">Sistema de Frenos</div>
+          <div class="precio-val"><sup>₡</sup>12.000</div>
+        </div>
+        <div class="precio-divider"></div>
+        <ul class="precio-list">
+          <li class="featured-li">Pastillas desde ₡12.000</li>
+          <li class="featured-li">Discos y tambores desde ₡35.000</li>
+          <li class="featured-li">Zapatas desde ₡18.000</li>
+          <li class="featured-li">Para Isuzu, Freightliner y UD</li>
+        </ul>
+        <a class="btn-cotizar" href="https://wa.me/50671044779?text=Hola%2C%20quiero%20cotizar%20frenos%20para%20mi%20cami%C3%B3n">Cotizar por WhatsApp</a>
+      </div>
+      <div class="precio-card">
+        <div class="precio-top">
+          <div class="precio-icon">⚙️</div>
+          <div class="precio-cat">Motor y Transmisión</div>
+          <div class="precio-val" style="font-size:32px;padding-top:6px;">A consultar</div>
+        </div>
+        <div class="precio-divider"></div>
+        <ul class="precio-list">
+          <li>Precio varía por modelo y año</li>
+          <li>Originales y compatibles</li>
+          <li>Cotización en menos de 24h</li>
+          <li>Garantía en piezas originales</li>
+        </ul>
+        <a class="btn-cotizar" href="https://wa.me/50671044779?text=Hola%2C%20quiero%20cotizar%20motor%20o%20transmisi%C3%B3n">Cotizar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA (reemplaza testimonios) -->
+<section id="como-funciona">
+  <div class="container">
+    <div class="sec-header center fade-in">
+      <div class="sec-eyebrow">El proceso</div>
+      <h2 class="sec-title-light">Simple. Rápido. Sin complicaciones.</h2>
+      <p class="sec-sub-light" style="margin:0 auto;">Así funciona solicitar su repuesto con nosotros, desde cualquier parte del país.</p>
+    </div>
+    <div class="pasos-grid fade-in">
+      <div class="paso-card tilt">
+        <div class="paso-num">01</div>
+        <div class="paso-icon">💬</div>
+        <div class="paso-step">Paso 01</div>
+        <h3>Consúltenos por WhatsApp o formulario</h3>
+        <p>Indíquenos la marca, el modelo, el año del camión y la pieza que necesita. Puede enviarnos una foto si tiene la pieza dañada a mano.</p>
+      </div>
+      <div class="paso-card tilt">
+        <div class="paso-num">02</div>
+        <div class="paso-icon">⚡</div>
+        <div class="paso-step">Paso 02</div>
+        <h3>Le respondemos en menos de 24 horas</h3>
+        <p>Verificamos disponibilidad y precio. Si no contamos con la pieza en bodega, le informamos el tiempo estimado de conseguirla.</p>
+      </div>
+      <div class="paso-card tilt">
+        <div class="paso-num">03</div>
+        <div class="paso-icon">🚛</div>
+        <div class="paso-step">Paso 03</div>
+        <h3>Su camión vuelve a rodar</h3>
+        <p>Retiro sin costo en Alajuela, o despachamos por courier a todo Costa Rica. Entrega rápida y segura.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros" class="sec-dark">
+  <div class="container">
+    <div class="nosotros-grid">
+      <div class="nosotros-text fade-in">
+        <div class="sec-eyebrow">¿Por qué elegirnos?</div>
+        <h2 class="sec-title-dark">Tu camión no puede esperar.</h2>
+        <p class="sec-sub-dark">Trabajamos rápido porque sabemos que cada hora con el camión parado representa pérdidas. La pieza correcta, al precio justo.</p>
+        <div class="difs">
+          <div class="dif">
+            <div class="dif-dot"></div>
+            <div>
+              <h4>Repuestos con garantía</h4>
+              <p>Piezas originales y compatibles verificadas. Si una pieza falla, la reponemos sin costo adicional.</p>
+            </div>
+          </div>
+          <div class="dif">
+            <div class="dif-dot"></div>
+            <div>
+              <h4>Respuesta el mismo día</h4>
+              <p>Envíenos la referencia y le confirmamos disponibilidad y precio en pocas horas.</p>
+            </div>
+          </div>
+          <div class="dif">
+            <div class="dif-dot"></div>
+            <div>
+              <h4>Envíos a todo Costa Rica</h4>
+              <p>Despachamos por courier a cualquier punto del país. También puede retirar en Alajuela sin costo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="stats-grid fade-in">
+        <div class="stat-box">
+          <div class="s-icon">🚛</div>
+          <div class="s-num" data-count="3">0</div>
+          <div class="s-label">Marcas atendidas</div>
+        </div>
+        <div class="stat-box">
+          <div class="s-icon">⚡</div>
+          <div class="s-num">24h</div>
+          <div class="s-label">Respuesta máxima</div>
+        </div>
+        <div class="stat-box wide">
+          <div class="s-icon">🇨🇷</div>
+          <div class="s-num" style="font-size:36px;">Alajuela → Todo CR</div>
+          <div class="s-label">Retiro gratis o courier nacional</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="sec-light">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <div class="sec-eyebrow">Contacto</div>
+      <h2 class="sec-title-light">Consultanos tu repuesto.</h2>
+    </div>
+    <div class="contacto-grid">
+      <div class="fade-in">
+        <p class="contacto-desc">Indíquenos qué camión tiene — marca, modelo y año — y qué pieza necesita. Le respondemos con disponibilidad y precio a la mayor brevedad.</p>
+        <div class="info-list">
+          <div class="info-row">
+            <div class="info-dot">📱</div>
+            <div><div class="info-lbl">WhatsApp</div><div class="info-val">+506 7104-4779</div></div>
+          </div>
+          <div class="info-row">
+            <div class="info-dot">📍</div>
+            <div><div class="info-lbl">Ubicación</div><div class="info-val">Alajuela, Costa Rica</div></div>
+          </div>
+          <div class="info-row">
+            <div class="info-dot">🕐</div>
+            <div><div class="info-lbl">Horario</div><div class="info-val">Lunes a Sábado, 7:00 am – 6:00 pm</div></div>
+          </div>
+          <div class="info-row">
+            <div class="info-dot">🚚</div>
+            <div><div class="info-lbl">Envíos</div><div class="info-val">A todo Costa Rica vía courier</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="contacto-form-box fade-in">
+        <form id="contactForm" novalidate>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="nombre">Nombre<em>*</em></label>
+              <input type="text" id="nombre" name="nombre" class="form-ctrl" placeholder="Tu nombre">
+              <div class="form-err" id="err-nombre">Por favor ingrese su nombre.</div>
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono<em>*</em></label>
+              <input type="tel" id="telefono" name="telefono" class="form-ctrl" placeholder="+506 XXXX-XXXX">
+              <div class="form-err" id="err-telefono">Por favor ingrese su número de teléfono.</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" class="form-ctrl" placeholder="tu@email.com">
+          </div>
+          <div class="form-group">
+            <label for="mensaje">¿Qué repuesto necesitás?<em>*</em></label>
+            <textarea id="mensaje" name="mensaje" class="form-ctrl" placeholder="Ej: Filtro de aceite Isuzu NQR 2018, o pastillas de freno Freightliner M2 2020..."></textarea>
+            <div class="form-err" id="err-mensaje">Por favor describa el repuesto que necesita.</div>
+          </div>
+          <div class="form-group">
+            <label class="consent-wrap">
+              <input type="checkbox" id="consentimiento" name="consentimiento">
+              <span class="consent-text">Acepto el uso de mis datos para responder mi consulta, conforme a la <a href="/aviso-privacidad" target="_blank">Política de Privacidad</a>.<em style="color:#E74C3C;font-style:normal;"> *</em></span>
+            </label>
+            <div class="form-err" id="err-consentimiento">Debe aceptar la política de privacidad para continuar.</div>
+          </div>
+          <button type="submit" class="btn-enviar" id="submitBtn">Enviar consulta</button>
+          <div class="form-msg" id="formMsg"></div>
+          <div class="wa-fallback" id="waFallback">
+            <a id="waFallbackLink" href="#" target="_blank">💬 Escríbanos directo por WhatsApp</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/imagenes/logo.jpg" alt="Camión Parts Solutions" style="height:72px;width:auto;object-fit:contain;margin-bottom:12px;border-radius:8px;">
+        <p class="f-brand-desc">Especialistas en repuestos para UD Trucks, Isuzu y Freightliner. Piezas con garantía y envíos a todo Costa Rica.</p>
+        <div class="social-row">
+          <a class="social-btn" href="#" aria-label="Facebook">📘</a>
+          <a class="social-btn" href="#" aria-label="Instagram">📷</a>
+          <a class="social-btn" href="https://wa.me/50671044779" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>Marcas</h4>
+        <ul>
+          <li><a href="#marcas">UD Trucks</a></li>
+          <li><a href="#marcas">Isuzu</a></li>
+          <li><a href="#marcas">Freightliner</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#repuestos">Catálogo</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#precios">Precios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-btm">
+      <span>© 2026 Camión Parts Solutions. Todos los derechos reservados.</span>
+      <span>Alajuela, Costa Rica 🇨🇷</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<div class="wa-float">
+  <div class="wa-tip">¡Consultá tu repuesto!</div>
+  <a class="wa-btn" href="https://wa.me/50671044779?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20consultar%20por%20un%20repuesto" target="_blank" aria-label="WhatsApp">💬</a>
+</div>
+
+<script>
+  const WA_NUM  = '50671044779';
+  const WA_BASE = 'https://wa.me/' + WA_NUM + '?text=';
+
+  /* ── LOADER ── */
+  window.addEventListener('load', () => {
+    setTimeout(() => document.getElementById('loader').classList.add('out'), 1400);
+  });
+
+  /* ── SCROLL PROGRESS ── */
+  const prog = document.getElementById('prog');
+  window.addEventListener('scroll', () => {
+    const s = document.documentElement;
+    prog.style.width = (s.scrollTop / (s.scrollHeight - s.clientHeight) * 100) + '%';
+  }, { passive: true });
+
+
+  /* ── HAMBURGER ── */
+  const hamburger  = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  function closeMobile() {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  }
+
+  /* ── INTERSECTION OBSERVER (fade + slide + scale) ── */
+  const makeObs = (cls, visCls, delay) => {
+    const o = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add(visCls), i * 80 + (delay || 0));
+          o.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll(cls).forEach(el => o.observe(el));
+  };
+  makeObs('.fade-in', 'visible');
+  makeObs('.sl-l',    'vis');
+  makeObs('.sl-r',    'vis', 100);
+  makeObs('.sc-i',    'vis', 60);
+
+  /* ── COUNT-UP ── */
+  const countObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el  = e.target;
+      const end = parseInt(el.dataset.count);
+      const dur = 1400;
+      const step = 16;
+      const inc  = end / (dur / step);
+      let cur = 0;
+      const t = setInterval(() => {
+        cur = Math.min(cur + inc, end);
+        el.textContent = Math.round(cur);
+        if (cur >= end) clearInterval(t);
+      }, step);
+      countObs.unobserve(el);
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('[data-count]').forEach(el => countObs.observe(el));
+
+  /* ── 3D TILT ── */
+  document.querySelectorAll('.tilt').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const r  = card.getBoundingClientRect();
+      const x  = e.clientX - r.left - r.width  / 2;
+      const y  = e.clientY - r.top  - r.height / 2;
+      const rX = -(y / r.height) * 10;
+      const rY =  (x / r.width)  * 10;
+      card.style.transform = `perspective(900px) rotateX(${rX}deg) rotateY(${rY}deg) scale(1.025)`;
+    });
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = '';
+    });
+  });
+
+  /* ── RIPPLE ── */
+  document.querySelectorAll('.rpl').forEach(btn => {
+    btn.addEventListener('click', e => {
+      const r  = btn.getBoundingClientRect();
+      const w  = document.createElement('span');
+      const sz = Math.max(r.width, r.height);
+      w.className = 'rpl-w';
+      w.style.cssText = `width:${sz}px;height:${sz}px;left:${e.clientX-r.left-sz/2}px;top:${e.clientY-r.top-sz/2}px`;
+      btn.appendChild(w);
+      setTimeout(() => w.remove(), 600);
+    });
+  });
+
+  /* ── ACTIVE NAV ON SCROLL ── */
+  const sections   = document.querySelectorAll('section[id]');
+  const navLinks   = document.querySelectorAll('.nav-links a');
+  const navObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        navLinks.forEach(a => a.classList.remove('act'));
+        const a = document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+        if (a) a.classList.add('act');
+      }
+    });
+  }, { threshold: 0.4 });
+  sections.forEach(s => navObs.observe(s));
+
+  /* ── BACK TO TOP ── */
+  const btt = document.getElementById('btt');
+  window.addEventListener('scroll', () => {
+    btt.classList.toggle('show', window.scrollY > 500);
+  }, { passive: true });
+  btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  /* ── STICKY CTA ── */
+  const scta  = document.getElementById('scta');
+  const sctaX = document.getElementById('scta-x');
+  let sctaDismissed = false;
+  const heroH = document.getElementById('inicio').offsetHeight;
+  window.addEventListener('scroll', () => {
+    if (sctaDismissed) return;
+    scta.classList.toggle('show', window.scrollY > heroH * 0.8);
+  }, { passive: true });
+  sctaX.addEventListener('click', () => {
+    sctaDismissed = true;
+    scta.classList.remove('show');
+  });
+
+  /* ── GALLERY LIGHTBOX ── */
+  const lbEl    = document.getElementById('lb');
+  const lbCard  = document.getElementById('lb-card');
+  const lbDots  = document.getElementById('lb-dots');
+  const lbPrev  = document.getElementById('lb-prev');
+  const lbNext  = document.getElementById('lb-next');
+  const lbX     = document.getElementById('lb-x');
+  const items   = Array.from(document.querySelectorAll('.galeria-item'));
+  let lbIdx = 0;
+
+  function lbShow(idx) {
+    lbIdx = (idx + items.length) % items.length;
+    const ph  = items[lbIdx].querySelector('.galeria-placeholder');
+    lbCard.innerHTML = `<div class="${ph.className}" style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border-radius:0">
+      <span style="font-size:56px">${ph.querySelector('.g-icon').textContent}</span>
+      <span style="font-size:18px;font-weight:600;color:rgba(255,255,255,.85)">${ph.querySelector('.g-label').textContent}</span>
+    </div>`;
+    document.querySelectorAll('.lb-d').forEach((d, i) => d.classList.toggle('on', i === lbIdx));
+  }
+
+  function lbOpen(idx) {
+    lbDots.innerHTML = items.map((_, i) => `<div class="lb-d${i===idx?' on':''}"></div>`).join('');
+    lbDots.querySelectorAll('.lb-d').forEach((d, i) => d.addEventListener('click', () => lbShow(i)));
+    lbShow(idx);
+    lbEl.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function lbClose() {
+    lbEl.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  items.forEach((item, i) => item.addEventListener('click', () => lbOpen(i)));
+  lbX.addEventListener('click', lbClose);
+  lbPrev.addEventListener('click', () => lbShow(lbIdx - 1));
+  lbNext.addEventListener('click', () => lbShow(lbIdx + 1));
+  lbEl.addEventListener('click', e => { if (e.target === lbEl) lbClose(); });
+  document.addEventListener('keydown', e => {
+    if (!lbEl.classList.contains('open')) return;
+    if (e.key === 'Escape')     lbClose();
+    if (e.key === 'ArrowLeft')  lbShow(lbIdx - 1);
+    if (e.key === 'ArrowRight') lbShow(lbIdx + 1);
+  });
+
+  /* ── HERO PARALLAX ── */
+  const heroLogo = document.querySelector('#inicio img');
+  if (heroLogo) {
+    window.addEventListener('scroll', () => {
+      heroLogo.style.transform = `translateY(${window.scrollY * 0.15}px)`;
+    }, { passive: true });
+  }
+
+  /* ── CONTACT FORM ── */
+  document.getElementById('contactForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+
+    const nombre        = document.getElementById('nombre');
+    const telefono      = document.getElementById('telefono');
+    const email         = document.getElementById('email');
+    const mensaje       = document.getElementById('mensaje');
+    const consentimiento= document.getElementById('consentimiento');
+    const btn           = document.getElementById('submitBtn');
+    const msgBox        = document.getElementById('formMsg');
+    const waFallback    = document.getElementById('waFallback');
+    const waFallbackLink= document.getElementById('waFallbackLink');
+
+    /* Reset */
+    ['nombre','telefono','mensaje','consentimiento'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.remove('err');
+      const er = document.getElementById('err-' + id);
+      if (er) er.classList.remove('show');
+    });
+    msgBox.className  = 'form-msg';
+    waFallback.style.display = 'none';
+
+    /* Validate */
+    let ok = true;
+    if (!nombre.value.trim())    { nombre.classList.add('err');    document.getElementById('err-nombre').classList.add('show');    ok = false; }
+    if (!telefono.value.trim())  { telefono.classList.add('err');  document.getElementById('err-telefono').classList.add('show');  ok = false; }
+    if (!mensaje.value.trim())   { mensaje.classList.add('err');   document.getElementById('err-mensaje').classList.add('show');   ok = false; }
+    if (!consentimiento.checked) { document.getElementById('err-consentimiento').classList.add('show'); ok = false; }
+    if (!ok) {
+      const box = document.querySelector('.contacto-form-box');
+      box.classList.add('shake');
+      setTimeout(() => box.classList.remove('shake'), 400);
+      return;
+    }
+
+    /* Build WhatsApp fallback URL */
+    const waText = encodeURIComponent(
+      'Hola, completé el formulario de su página web.\n' +
+      'Nombre: ' + nombre.value.trim() + '\n' +
+      'Teléfono: ' + telefono.value.trim() + '\n' +
+      'Repuesto: ' + mensaje.value.trim()
+    );
+    waFallbackLink.href = WA_BASE + waText;
+
+    btn.disabled = true;
+    btn.textContent = 'Enviando...';
+
+    try {
+      const res = await fetch('/api/contacto', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          nombre:    nombre.value.trim(),
+          email:     email.value.trim(),
+          telefono:  telefono.value.trim(),
+          mensaje:   mensaje.value.trim(),
+          timestamp: new Date().toISOString()
+        })
+      });
+
+      const data = await res.json().catch(() => ({}));
+
+      if (res.ok && data.success !== false) {
+        msgBox.textContent = '✅ ¡Consulta enviada! Te respondemos a la brevedad por WhatsApp.';
+        msgBox.className = 'form-msg ok';
+        this.reset();
+      } else {
+        throw new Error('server');
+      }
+    } catch {
+      msgBox.textContent = '⚠️ Hubo un problema al enviar. Usá el botón de abajo para contactarnos directamente.';
+      msgBox.className = 'form-msg bad';
+      waFallback.style.display = 'block';
+    }
+
+    btn.disabled = false;
+    btn.textContent = 'Enviar consulta';
+  });
+</script>
+</body>
+</html>
